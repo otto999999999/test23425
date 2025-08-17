@@ -1,0 +1,5 @@
+C:\Users\Len Weith\Desktop\rat3\Server\Client.exe
+C:\Users\Len Weith\Desktop\rat3\Server\Client.dll
+C:\Users\Len Weith\Desktop\rat3\Server\Client.deps.json
+C:\Users\Len Weith\Desktop\rat3\Server\Client.runtimeconfig.json
+C:\Users\Len Weith\Desktop\rat3\Server\Client.pdb

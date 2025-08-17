@@ -1,0 +1,5 @@
+C:\Users\Len Weith\Desktop\rat3\Server\bin\Debug\net9.0-windows\Client.exe
+C:\Users\Len Weith\Desktop\rat3\Server\bin\Debug\net9.0-windows\Client.dll
+C:\Users\Len Weith\Desktop\rat3\Server\bin\Debug\net9.0-windows\Client.deps.json
+C:\Users\Len Weith\Desktop\rat3\Server\bin\Debug\net9.0-windows\Client.runtimeconfig.json
+C:\Users\Len Weith\Desktop\rat3\Server\bin\Debug\net9.0-windows\Client.pdb
